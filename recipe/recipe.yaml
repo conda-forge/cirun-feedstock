@@ -1,16 +1,16 @@
 schema_version: 1
 
 context:
-  version: '0.31'
-  build_number: '0'
+  version: "0.32"
+  build_number: 0
 
 package:
   name: cirun
   version: ${{ version }}
 
 source:
-- url: https://files.pythonhosted.org/packages/source/c/cirun/cirun-${{ version }}.tar.gz
-  sha256: fe6199a1a889697fe6864b4d904e851273717367b9872cfa3d865dec8a2768d4
+  - url: https://files.pythonhosted.org/packages/source/c/cirun/cirun-${{ version }}.tar.gz
+    sha256: 1412c4d44fe49f5b5ffee6e2ca57bb948cd8fe27a0c1e5b0e9152c67dbf3659d
 
 build:
   number: 0
